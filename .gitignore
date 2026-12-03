@@ -1,20 +1,12 @@
-# Dependencies
 node_modules/
-
-# Environment secrets
+.expo/
 .env
 .env.*
 !.env.example
-
-# Expo
-.expo/
+.claude/
+.vscode/
 dist/
 web-build/
-
-# Logs
 npm-debug.log*
-yarn-debug.log*
-
-# Operating system
 .DS_Store
 Thumbs.db
